@@ -4,9 +4,11 @@
 
 This repository contains the public website build and its referenced assets.
 
-## Open-source projects
+Original site text, artwork, photos and videos are © Murphy. All rights reserved. Commercial reuse requires separate written permission. Third-party materials retain their own terms. The linked software projects have separate licenses.
+
+## Source code for noncommercial use
 
 - [Bibliothecary](https://github.com/Muurrphy/bibliothecary) — a personal librarian for books, articles and papers.
 - [Bipu](https://github.com/Muurrphy/bipu) — an SO-101 robot pet powered by Jev.
 
-Project source code is maintained in those repositories; writing drafts and private application documents are not included here.
+The current code in both repositories uses PolyForm Noncommercial 1.0.0. See each project for terms and exceptions.
